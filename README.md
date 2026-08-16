@@ -1,4 +1,6 @@
-<h1 align="center">Hi, I'm Ivana 👋</h1>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD6E8,100:C9E4FF&height=200&section=header&text=Hi,%20I'm%20Ivana%20👋&fontSize=42&fontColor=4A4A4A&animation=fadeIn&fontAlignY=38"/>
+</p>
 
 <p align="center">
   Computer Science student, passionate about building things with code.
@@ -54,6 +56,6 @@
 | [Spring PetClinic Microservices DevOps](https://github.com/ivana-los/kii_proektna) | Open-source microservices application focused on implementing modern DevOps practices (CI/CD, containerization, orchestration). | Docker, Jenkins, Kubernetes, Git |
 | [MoodLens](https://github.com/ivana-los/pshilogija_proekt) | Wellness and mental health tracking web application. | HTML, CSS, JavaScript |
 
-
+---
 
 <p align="center"><i>Thanks for stopping by! ⭐ Feel free to explore my repos.</i></p>
