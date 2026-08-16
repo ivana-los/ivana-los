@@ -55,7 +55,7 @@
 | [music-analyzer-app](https://github.com/BojanChe04/music-analyzer-app) | Spotify-powered web application that helps users explore and understand their music taste. | Svelte, Node.js |
 | [Spring PetClinic Microservices DevOps](https://github.com/ivana-los/kii_proektna) | Open-source microservices application focused on implementing modern DevOps practices (CI/CD, containerization, orchestration). | Docker, Jenkins, Kubernetes, Git |
 | [MoodLens](https://github.com/ivana-los/pshilogija_proekt) | Wellness and mental health tracking web application. | HTML, CSS, JavaScript |
-|Puppet_lab (https://github.com/ivana-los/Puppet_lab)|Web-Based Skeleton Rigging System is a computer graphics project that enables users to create and manipulate skeletal rigs for 3D models through a web interface.|WebGL |
+|[Puppet_lab](https://github.com/ivana-los/Puppet_lab)|Web-Based Skeleton Rigging System is a computer graphics project that enables users to create and manipulate skeletal rigs for 3D models through a web interface.|WebGL |
 
 ---
 
