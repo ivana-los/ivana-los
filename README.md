@@ -29,16 +29,26 @@
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Svelte-FF3E00?style=for-the-badge&logo=svelte&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/>
 </p>
+
+---
 
 ### 🚀 Featured Projects
 
 | Project | Description | Tech |
 |---|---|---|
-| [F1-stats](https://github.com/ivana-los/F1-stats) | Python |F1 Analytics is a web application built with Django that provides Formula 1 statistics, driver and constructor information, race results, and performance insights. 
-| [music-analyzer-app]|(https://github.com/BojanChe04/music-analyzer-app) | Svelte | Music Analyzer is a Spotify-powered web application built with Svelte and Node.js that helps users explore and understand their music taste.
-| [petChilic] | (https://github.com/ivana-los/kii_proektna) | Docker,Git,Jenkins,Kubernetis |Spring PetClinic Microservices DevOps Project is an open-source microservices application where I focused on implementing modern DevOps practices.
-| [MoodLens] | (https://github.com/ivana-los/pshilogija_proekt) |Html,Js,Css| MoodLens is a wellness and mental health tracking web application
+| [F1-stats](https://github.com/ivana-los/F1-stats) | Web application built with Django that provides Formula 1 statistics, driver and constructor information, race results, and performance insights. | Python, Django |
+| [music-analyzer-app](https://github.com/BojanChe04/music-analyzer-app) | Spotify-powered web application that helps users explore and understand their music taste. | Svelte, Node.js |
+| [Spring PetClinic Microservices DevOps](https://github.com/ivana-los/kii_proektna) | Open-source microservices application focused on implementing modern DevOps practices (CI/CD, containerization, orchestration). | Docker, Jenkins, Kubernetes, Git |
+| [MoodLens](https://github.com/ivana-los/pshilogija_proekt) | Wellness and mental health tracking web application. | HTML, CSS, JavaScript |
+
+---
 
 ### 📊 GitHub Stats
 
