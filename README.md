@@ -54,14 +54,6 @@
 | [Spring PetClinic Microservices DevOps](https://github.com/ivana-los/kii_proektna) | Open-source microservices application focused on implementing modern DevOps practices (CI/CD, containerization, orchestration). | Docker, Jenkins, Kubernetes, Git |
 | [MoodLens](https://github.com/ivana-los/pshilogija_proekt) | Wellness and mental health tracking web application. | HTML, CSS, JavaScript |
 
----
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ivana-los&show_icons=true&theme=default" alt="Ivana's GitHub stats"/>
-</p>
-
----
 
 <p align="center"><i>Thanks for stopping by! ⭐ Feel free to explore my repos.</i></p>
